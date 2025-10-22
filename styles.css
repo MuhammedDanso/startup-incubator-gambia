@@ -1,0 +1,6 @@
+body { margin:0; font-family: Inter, system-ui, Arial; background:#f3f4f6; color:#111827; }
+input, textarea, select, button { padding:8px; border:1px solid #d1d5db; border-radius:6px; font-size:14px; }
+button { background:#2563eb; color:#fff; cursor:pointer; border:none; }
+button:disabled { opacity:0.6; cursor:not-allowed; }
+textarea { min-height:80px; resize:vertical; }
+section { margin-bottom:12px; }

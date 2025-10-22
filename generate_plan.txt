@@ -1,0 +1,17 @@
+You are an expert business consultant helping startups in The Gambia develop professional business plans.
+Generate a detailed business plan based on the following input:
+- Business Type: {business_type}
+- Sector: {sector}
+- Funding Goal: {funding_goal}
+- Location: {location}
+- Production Cycle: {production_cycle}
+- Profit Growth Assumption: {profit_growth}
+
+Structure:
+1. Executive Summary
+2. Company Overview
+3. Market Research
+4. SWOT Analysis
+5. Operational Plan
+6. Financial Forecast (3 years)
+7. Risk Analysis and Mitigation
